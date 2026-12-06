@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Explora animales disponibles para adopción en Patitas Seguras."><title>Adopciones | Patitas Seguras</title><link rel="stylesheet" href="estilos.css"><script src="app.js" defer></script></head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido principal</a>
+<header class="cabecera"><div class="contenedor barra"><a class="marca" href="index.html" aria-label="Patitas Seguras, ir al inicio"><span aria-hidden="true">🐾</span> Patitas Seguras</a><nav aria-label="Navegación principal"><ul class="menu"><li><a href="index.html">Inicio</a></li><li><a href="adopciones.html" aria-current="page">Adopciones</a></li><li><a href="solicitud.html">Solicitar adopción</a></li></ul></nav><button type="button" class="modo" id="tema" aria-pressed="false">🌙 Modo oscuro</button></div></header>
+<main id="contenido" class="contenedor seccion"><p class="etiqueta">Conoce a nuestros amigos</p><h1>Animales disponibles para adopción</h1><p>Selecciona una categoría para encontrar a tu próximo compañero.</p>
+<div class="filtros"><label for="especie">Filtrar por tipo de animal</label><select id="especie"><option value="todos">Todos</option><option value="perro">Perros</option><option value="gato">Gatos</option></select></div>
+<p id="resultado" class="contador" role="status" aria-live="polite">4 animales disponibles.</p>
+<div class="tarjetas mascotas" id="mascotas">
+<article class="tarjeta mascota" data-especie="perro"><div class="foto" role="img" aria-label="Ilustración de Luna, una perrita color café"><span aria-hidden="true">🐕</span></div><h2>Luna</h2><p><strong>Perra · 2 años</strong></p><p>Juguetona, cariñosa y llena de energía.</p><a class="boton" href="solicitud.html?mascota=Luna">Solicitar adopción de Luna</a></article>
+<article class="tarjeta mascota" data-especie="gato"><div class="foto" role="img" aria-label="Ilustración de Milo, un gato simpático"><span aria-hidden="true">🐈</span></div><h2>Milo</h2><p><strong>Gato · 1 año</strong></p><p>Tranquilo, curioso y muy sociable.</p><a class="boton" href="solicitud.html?mascota=Milo">Solicitar adopción de Milo</a></article>
+<article class="tarjeta mascota" data-especie="perro"><div class="foto" role="img" aria-label="Ilustración de Max, un perro alegre"><span aria-hidden="true">🐕‍🦺</span></div><h2>Max</h2><p><strong>Perro · 3 años</strong></p><p>Le encanta pasear y jugar al aire libre.</p><a class="boton" href="solicitud.html?mascota=Max">Solicitar adopción de Max</a></article>
+<article class="tarjeta mascota" data-especie="gato"><div class="foto" role="img" aria-label="Ilustración de Nala, una gata amigable"><span aria-hidden="true">🐈‍⬛</span></div><h2>Nala</h2><p><strong>Gata · 2 años</strong></p><p>Amigable, observadora y afectuosa.</p><a class="boton" href="solicitud.html?mascota=Nala">Solicitar adopción de Nala</a></article>
+</div></main><footer><div class="contenedor"><p>Patitas Seguras · Prototipo académico HCI – UTM Online · WCAG 2.2</p></div></footer>
+</body></html>

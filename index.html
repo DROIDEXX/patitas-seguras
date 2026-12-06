@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Patitas Seguras: prototipo accesible de adopción responsable de animales.">
+  <title>Inicio | Patitas Seguras</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido principal</a>
+  <header class="cabecera">
+    <div class="contenedor barra">
+      <a class="marca" href="index.html" aria-label="Patitas Seguras, ir al inicio"><span aria-hidden="true">🐾</span> Patitas Seguras</a>
+      <nav aria-label="Navegación principal">
+        <ul class="menu"><li><a href="index.html" aria-current="page">Inicio</a></li><li><a href="adopciones.html">Adopciones</a></li><li><a href="solicitud.html">Solicitar adopción</a></li></ul>
+      </nav>
+      <button type="button" class="modo" id="tema" aria-pressed="false">🌙 Modo oscuro</button>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="hero"><div class="contenedor hero-grid"><div><p class="etiqueta">Adopción responsable</p><h1>Un hogar cambia una vida</h1><p>Conoce a los animales que buscan una familia. Explora sus historias y realiza una solicitud de adopción de manera sencilla y accesible.</p><a class="boton" href="adopciones.html">Conocer animales disponibles</a></div><div class="ilustracion" role="img" aria-label="Ilustración de un perro y un gato esperando encontrar un hogar"><span aria-hidden="true">🐶 🐱</span><p>¡Hay un amigo esperándote!</p></div></div></section>
+    <section class="contenedor seccion" aria-labelledby="como-funciona"><h2 id="como-funciona">¿Cómo funciona?</h2><div class="tarjetas"><article class="tarjeta"><span class="numero">1</span><h3>Explora</h3><p>Revisa las mascotas disponibles y sus características.</p></article><article class="tarjeta"><span class="numero">2</span><h3>Elige</h3><p>Identifica al compañero que mejor se adapte a tu hogar.</p></article><article class="tarjeta"><span class="numero">3</span><h3>Solicita</h3><p>Completa el formulario de interés y recibe una confirmación de demostración.</p></article></div></section>
+    <section class="contenedor seccion aviso" aria-labelledby="accesibilidad"><h2 id="accesibilidad">Una web pensada para todos</h2><p>Este prototipo permite navegar con el teclado, alternar entre modo claro y oscuro, identificar fácilmente los controles y leer mensajes claros al completar formularios.</p></section>
+  </main>
+  <footer><div class="contenedor"><p>Patitas Seguras · Prototipo académico HCI – UTM Online · WCAG 2.2</p></div></footer>
+</body>
+</html>
